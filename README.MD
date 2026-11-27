@@ -10,7 +10,7 @@ To launch (only at start of round), click space or enter<br>
 To thrust, hold the up arrow <br>
 To pitch, use right and left arrow keys <br>
 The HUD in the top right of your screen shows you your altitude and distance from the target. The target is at 0 altitude, so try to get to 0 Distance and 0 Altitude as quickly as possible<br>
-![GUI](screenshots/hud.png)
+![GUI](screenshots/gui.png)
 Throughout the level, you can collect various 'Score Bonuses', which are added to your final score at the end of the level. One of those is for going very high, try to find the rest yourself!<br>
 Score is determined by how quickly and accurately you hit the target <br>
 This is the target!
